@@ -6,3 +6,47 @@ ct_timestamp_utc,domain,issuer,score,reasons
 2026-12-01T01:01:31.677201+00:00,"18th-19th floor, vietcombank tower, 5 me linh square","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust EV RSA CA 2018",2,kw:vietcombank
 2026-12-01T01:01:31.677201+00:00,"floor 12 & 17 vietcombank building, 198 tran quang khai, tran quang khai, hoan kiem","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:vietcombank
 2026-12-01T01:01:31.677201+00:00,"12th & 17th vietcombank tower, 198 tran quang khai, hoan kiem district","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:vietcombank
+2026-12-01T17:55:48.493226+00:00,"10th and 21st floor, techcombank building, 191 ba trieu, le dai hanh, hai ba trung","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:techcombank
+2026-12-01T17:55:48.493226+00:00,"floor 10 and floor 21, techcombank building, 191 ba trieu, le dai hanh, hai ba trung","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:techcombank
+2026-12-01T17:55:48.493226+00:00,"10th floor and 21st floor, techcombank building, 191 ba trieu, le dai hanh, hai ba trung,","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:techcombank
+2026-12-01T17:55:48.493226+00:00,"floor 10 + 21, techcombank building, 191 ba trieu, le dai hanh ward, hai ba trung district","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:techcombank
+2026-12-01T17:55:48.493226+00:00,ras.techcombank.com.vn,"C=US, O=""VeriSign, Inc."", OU=VeriSign Trust Network, OU=Terms of use at https://",2,kw:techcombank
+2026-12-01T17:55:48.493226+00:00,techcombank,"C=US, O=""VeriSign, Inc."", OU=VeriSign Trust Network, OU=Terms of use at https://",4,kw:techcombank;lev<=2:techcombank
+2026-12-01T17:55:48.493226+00:00,agribank securities corporation,"C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R46 EV TLS CA 2025",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,agribank.com,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",4,kw:agribank;lev<=2:agribank
+2026-12-01T17:55:48.493226+00:00,"agribank, fcb","C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",4,kw:agribank;lev<=2:agribank
+2026-12-01T17:55:48.493226+00:00,agribank of namibia,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,ems.agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,intranet.agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,mail.agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,sai.agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,agribank.com.namail.agribank.com.naintranet.agribank.com.naautodiscover.agribank.com.nasai.agribank.com.naems.agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",4,kw:agribank;lev<=2:agribank
+2026-12-01T17:55:48.493226+00:00,autodiscover.agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,agribank.com.namail.agribank.com.naintranet.agribank.com.naautodiscover.agribank.com.nasai.agribank.com.napublications.agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert Global G2 TLS RSA SHA256 2020 CA1",4,kw:agribank;lev<=2:agribank
+2026-12-01T17:55:48.493226+00:00,vietnam bank for agriculture and rural development - agribank,"C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust RSA CA 2018",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,agribank plc,"C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,agribankplc.com,"C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,publications.agribank.com.na,"C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,ebanking.agribankplc.com,"C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,www.ebanking.agribankplc.com,"C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,vietnam bank for agri. & rural dev. (agribank) cambodia branch,"C=US, O=DigiCert Inc, CN=DigiCert TLS RSA SHA256 2020 CA1",2,kw:agribank
+2026-12-01T17:55:48.493226+00:00,momo--an.allencaophotography.com,"C=US, O=Let's Encrypt, CN=YR2",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,www.momo--an.allencaophotography.com,"C=US, O=Let's Encrypt, CN=YR2",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,momo--katayu.com,"C=US, O=Let's Encrypt, CN=YR2",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,www.momo--katayu.com,"C=US, O=Let's Encrypt, CN=YR2",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,momo--l5ws5jq3.autobricksai.run,"C=US, O=Let's Encrypt, CN=YR2",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,momo-x-omom-1.workers.dev,"C=GB, O=Sectigo Limited, CN=Sectigo Public Server Authentication CA DV E36",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,cj-and-momo--1.unkshotit.com,"C=US, O=Let's Encrypt, CN=YR2",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,www.cj-and-momo--1.unkshotit.com,"C=US, O=Let's Encrypt, CN=YR2",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,momo--design.com,"C=US, O=Let's Encrypt, CN=R12",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,www.momo--design.com,"C=US, O=Let's Encrypt, CN=R12",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,g-momo.co.jp,"C=JP, O=""Cybertrust Japan Co., Ltd."", CN=Cybertrust Japan SureServer CA G4",4,kw:momo;lev<=2:momo
+2026-12-01T17:55:48.493226+00:00,"momo co.,ltd.","C=JP, O=""Cybertrust Japan Co., Ltd."", CN=Cybertrust Japan SureServer CA G4",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,www.g-momo.co.jp,"C=JP, O=""Cybertrust Japan Co., Ltd."", CN=Cybertrust Japan SureServer CA G4",4,kw:momo;lev<=2:momo
+2026-12-01T17:55:48.493226+00:00,xn--momo---np8iw24lx61d.dituvossodai.lt,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,xn--momo--c63doh.kanami.net,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,xn--momo--ptt-zc0p4236a.e20biz.es,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,www.xn--momo--ptt-zc0p4236a.e20biz.es,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,www.xn--momo---f52lo1s2st.dituvossodai.lt,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
+2026-12-01T17:55:48.493226+00:00,xn--momo---f52lo1s2st.dituvossodai.lt,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
