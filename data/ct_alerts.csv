@@ -1,0 +1,8 @@
+ct_timestamp_utc,domain,issuer,score,reasons
+2026-12-01T01:01:31.677201+00:00,"vietcombank financial leasing co.,ltd","C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R46 OV TLS CA 2025",2,kw:vietcombank
+2026-12-01T01:01:31.677201+00:00,vietcombank securities company limited,"C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R3 EV TLS CA 2025",2,kw:vietcombank
+2026-12-01T01:01:31.677201+00:00,"vietcombank financial leasing co., ltd","C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018",2,kw:vietcombank
+2026-12-01T01:01:31.677201+00:00,"floor 12 & 17, vietcombank building, 198 tran quang khai, tran quang khai, hoan kiem","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:vietcombank
+2026-12-01T01:01:31.677201+00:00,"18th-19th floor, vietcombank tower, 5 me linh square","C=US, O=DigiCert Inc, OU=www.digicert.com, CN=GeoTrust EV RSA CA 2018",2,kw:vietcombank
+2026-12-01T01:01:31.677201+00:00,"floor 12 & 17 vietcombank building, 198 tran quang khai, tran quang khai, hoan kiem","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:vietcombank
+2026-12-01T01:01:31.677201+00:00,"12th & 17th vietcombank tower, 198 tran quang khai, hoan kiem district","C=BE, O=GlobalSign nv-sa, CN=GlobalSign Extended Validation CA - SHA256 - G3",2,kw:vietcombank
