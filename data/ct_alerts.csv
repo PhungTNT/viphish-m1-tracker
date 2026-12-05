@@ -50,3 +50,12 @@ ct_timestamp_utc,domain,issuer,score,reasons
 2026-12-01T17:55:48.493226+00:00,www.xn--momo--ptt-zc0p4236a.e20biz.es,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
 2026-12-01T17:55:48.493226+00:00,www.xn--momo---f52lo1s2st.dituvossodai.lt,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
 2026-12-01T17:55:48.493226+00:00,xn--momo---f52lo1s2st.dituvossodai.lt,"C=US, O=Let's Encrypt, CN=R13",2,kw:momo
+2026-12-05T01:14:10.408107+00:00,bidv securities joint stock company,"C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R46 EV TLS CA 2025",2,kw:bidv
+2026-12-05T01:14:10.408107+00:00,bidv.com.mm,"C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R46 OV TLS CA 2025",4,kw:bidv;lev<=2:bidv
+2026-12-05T01:14:10.408107+00:00,the jscb for investment and devt of vn (bidv) (yangon branch),"C=BE, O=GlobalSign nv-sa, CN=GlobalSign GCC R46 OV TLS CA 2025",2,kw:bidv
+2026-12-05T01:14:10.408107+00:00,www.bidv.com.mm,"C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018",4,kw:bidv;lev<=2:bidv
+2026-12-05T01:14:10.408107+00:00,bidv - sumi trust leasing company. ltd,"C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018",2,kw:bidv
+2026-12-05T01:14:10.408107+00:00,bidv insurance corporation,"C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018",2,kw:bidv
+2026-12-05T01:14:10.408107+00:00,bidv.mybic.vn,"C=BE, O=GlobalSign nv-sa, CN=GlobalSign RSA OV SSL CA 2018",4,kw:bidv;lev<=2:bidv
+2026-12-05T01:14:10.408107+00:00,bidv-agile26a--agile2025-03.asia-southeast1.hosted.app,"C=US, O=Google Trust Services, CN=WR3",2,kw:bidv
+2026-12-05T01:14:10.408107+00:00,bidv-agile261--agile2025-03.asia-southeast1.hosted.app,"C=US, O=Google Trust Services, CN=WR3",2,kw:bidv
