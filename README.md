@@ -1,6 +1,6 @@
 # ViPhish M1 — Giám sát Certificate Transparency & Danh sách đen (24/7)
 
-- **Cập nhật lần cuối (UTC):** `2026-12-05T18:41:09.253934+00:00`
+- **Cập nhật lần cuối (UTC):** `2026-12-06T00:49:14.283900+00:00`
 - **Tổng cảnh báo CT đã ghi nhận (`data/ct_alerts.csv`):** `60` domain
-- **Tổng mốc danh sách đen đã ghi (`data/blacklist_first_seen.csv`):** `2793` cặp (nguồn, domain)
+- **Tổng mốc danh sách đen đã ghi (`data/blacklist_first_seen.csv`):** `3041` cặp (nguồn, domain)
 - **Số domain khớp chéo CT $\leftrightarrow$ Danh sách đen (RQ1):** `0` domain
